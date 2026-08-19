@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.o
+*.out
+*.dSYM/
+
+outputs/ttc-prototype/ttc_bench
+outputs/ttc-rc/ttc_rc_bench
+outputs/ttc-rc/benchmark-raw.csv
+outputs/ttc-rc/results.csv
+
+data/
+*.market
